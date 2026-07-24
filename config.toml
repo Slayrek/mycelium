@@ -1,0 +1,16 @@
+# config.toml
+node_name = "node-alpha"
+relay = true
+encryption = true
+mtu = 1500
+
+[ethernet]
+enabled = true
+# На Windows імена інтерфейсів виглядають як \Device\NPF_{UUID}.
+# Залиште список порожнім, щоб Mycelium спробував прослуховувати всі активні інтерфейси.
+interfaces = []
+ether_type = 35000  # 0x88B8 (чи інший Local Experimental)
+
+[radio]
+enabled = false
+interface = "COM3"

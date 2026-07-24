@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mycelium | Zero Infrastructure Mesh Network</title>
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="star-container"></div>
+    
+    <header class="hero">
+      <div class="logo">Mycelium</div>
+      <h1 class="hero-title">Zero Infrastructure<br>Mesh Network</h1>
+      <p class="hero-subtitle">Decentralized. Peer-to-peer. Pure Layer 2 Ethernet.</p>
+      
+      <div class="cta-buttons">
+        <a href="https://github.com/Slayrek/mycelium/releases/latest/download/MyceliumInstaller.exe" class="btn primary-btn">Download for Windows</a>
+        <a href="https://npcap.com/#download" target="_blank" class="btn secondary-btn">Install Npcap Driver</a>
+      </div>
+    </header>
+
+    <section class="features">
+      <div class="feature-card">
+        <h3>No IP. No DNS.</h3>
+        <p>Operates entirely on Raw Ethernet frames (EtherType 0x88B5). Bypasses traditional firewalls and routing.</p>
+      </div>
+      <div class="feature-card">
+        <h3>End-to-End Encryption</h3>
+        <p>Every payload is encrypted with military-grade XSalsa20-Poly1305. Your Node ID is your Ed25519 public key.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Mesh Routing</h3>
+        <p>Messages hop through intermediate nodes to reach their destination. Perfect for ad-hoc and radio networks.</p>
+      </div>
+    </section>
+
+    <section class="terminal-preview">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="title">powershell</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">PS C:\></span> mycelium start</p>
+          <p class="log">Starting Mycelium daemon...</p>
+          <p class="log">Using interface: Ethernet (Realtek PCIe GbE)</p>
+          <p class="log">[DAEMON RUNNING]</p>
+          <p class="log">Node ID: 8ce7500dfe69b74443318627b16c057a34af0b4dab4f5a065cc828898adcb2f9</p>
+          <br>
+          <p class="log highlight">[RECV] from b8fafae4: Hello from the Mesh!</p>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,123 @@
+2026-07-24 21:39:11,134 - mycelium.api.network - INFO - Node Started. ID: b8ffc2d57791f537...
+2026-07-24 21:39:11,134 - mycelium.api.network - INFO - Node Started. ID: f22b2b35ac0b6801...
+2026-07-24 21:39:11,135 - mycelium.routing.service - DEBUG - Discovered neighbor: b8ffc2d5
+2026-07-24 21:39:11,135 - mycelium.routing.service - DEBUG - Discovered neighbor: f22b2b35
+2026-07-24 21:39:16,044 - mycelium.routing.service - DEBUG - Discovered neighbor: f22b2b35
+2026-07-24 21:39:16,586 - mycelium.routing.service - DEBUG - Discovered neighbor: b8ffc2d5
+2026-07-24 21:39:17,145 - mycelium.api.network - INFO - Node Stopped.
+2026-07-24 21:39:17,146 - mycelium.api.network - INFO - Node Stopped.
+2026-07-24 21:51:05,187 - mycelium.transport.ethernet - INFO - Starting EthernetTransport on \Device\NPF_{26DF2D4E-E630-4116-B8CF-85B0E08EFAE6} (EtherType 0x88B5)
+2026-07-24 21:51:05,187 - mycelium.api.network - INFO - Node Started. ID: 8ce7500dfe69b744...
+2026-07-24 21:51:05,191 - mycelium.daemon.server - INFO - Daemon API listening on 127.0.0.1:9876
+2026-07-24 21:51:08,370 - mycelium.transport.ethernet - INFO - Stopping EthernetTransport on \Device\NPF_{26DF2D4E-E630-4116-B8CF-85B0E08EFAE6}
+2026-07-24 21:51:08,371 - mycelium.api.network - INFO - Node Stopped.
+2026-07-24 21:53:50,213 - mycelium.transport.ethernet - INFO - Starting EthernetTransport on \Device\NPF_{26DF2D4E-E630-4116-B8CF-85B0E08EFAE6} (EtherType 0x88B5)
+2026-07-24 21:53:50,214 - mycelium.api.network - INFO - Node Started. ID: 8ce7500dfe69b744...
+2026-07-24 21:53:50,216 - mycelium.daemon.server - INFO - Daemon API listening on 127.0.0.1:9876
+2026-07-24 21:57:56,063 - mycelium.transport.ethernet - INFO - Stopping EthernetTransport on \Device\NPF_{26DF2D4E-E630-4116-B8CF-85B0E08EFAE6}
+2026-07-24 21:57:56,063 - mycelium.api.network - INFO - Node Stopped.
+2026-07-24 21:58:09,044 - mycelium.transport.ethernet - INFO - Starting EthernetTransport on \Device\NPF_{98F974CF-4D4F-4AF6-ABE7-C8F4D3E9A975} (EtherType 0x88B5)
+2026-07-24 21:58:09,045 - mycelium.api.network - INFO - Node Started. ID: 8ce7500dfe69b744...
+2026-07-24 21:58:09,047 - mycelium.daemon.server - INFO - Daemon API listening on 127.0.0.1:9876
+2026-07-24 21:58:12,823 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:58:17,854 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:58:22,751 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:58:27,517 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:58:32,580 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:58:37,953 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:58:43,050 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:58:48,477 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:58:53,096 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:58:58,116 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:02,813 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:08,138 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:13,083 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:17,804 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:22,691 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:27,496 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:32,144 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:37,363 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:41,995 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:46,539 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:51,415 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 21:59:55,949 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:01,326 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:06,211 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:11,659 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:16,392 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:21,549 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:26,073 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:31,240 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:36,464 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:41,345 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:46,406 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:51,304 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:00:56,768 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:01,505 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:06,929 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:11,815 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:16,877 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:22,210 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:27,389 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:32,308 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:37,315 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:42,784 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:47,688 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:52,805 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:01:57,577 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:02,519 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:07,960 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:12,736 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:17,277 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:22,546 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:27,748 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:33,228 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:37,928 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:43,108 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:48,523 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:53,219 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:02:58,612 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:03,729 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:08,731 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:13,798 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:19,039 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:24,229 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:29,002 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:34,446 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:39,500 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:44,337 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:48,983 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:53,846 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:03:59,260 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:04:03,977 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:04:08,749 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:04:14,069 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:04:18,850 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:04:24,119 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:04:29,611 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:04:34,418 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:04:39,432 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:04:44,933 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:04:50,393 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:04:55,516 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:00,123 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:04,834 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:09,452 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:14,192 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:19,036 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:24,037 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:29,452 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:34,468 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:39,333 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:43,865 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:48,635 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:53,837 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:05:59,211 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:06:04,070 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:06:08,640 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:06:13,858 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:06:18,452 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:06:23,202 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:06:28,004 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:06:33,100 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
+2026-07-24 22:06:38,436 - mycelium.routing.service - DEBUG - Discovered neighbor: b8fafae4
